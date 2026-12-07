@@ -1,19 +1,23 @@
-# OldTendo Network
+# OldTendo Website
 
-Статическая главная страница независимого проекта OldTendo Network.
+Официальная информационная площадка независимого проекта OldTendo.
 
-## Запуск локально
+## Структура
 
-Откройте `index.html` в браузере. Сборка и сервер не требуются.
+- `/` — главная страница
+- `/oldgo/` — клиент OldGo и его статус
+- `/network/` — концепция OldTendo Network
+- `/docs/` — документация и заметки
+- `/downloads/` — ссылки на сборки OldGo
 
-## Публикация через GitHub Pages
+## Технологии
 
-1. Откройте Settings → Pages в репозитории.
-2. В разделе Build and deployment выберите Deploy from a branch.
-3. Выберите ветку `main` и папку `/ (root)`.
-4. Сохраните настройки. GitHub Pages опубликует сайт и покажет адрес.
+Статический HTML, CSS и JavaScript. Никакого backend или регистрации аккаунтов пока нет. Сайт адаптирован для мобильных экранов и не требует сборки.
 
-## Изображение
+## Публикация
 
-Главное изображение Nintendo 3DS загружается с Wikimedia Commons. Автор: Evan-Amos. Лицензия: CC0.
-Сайт — независимый фан-проект и не связан с Nintendo.
+Репозиторий подготовлен для GitHub Pages. В Settings → Pages выбери Deploy from a branch, ветку `main` и папку `/ (root)`, если Pages ещё не включён.
+
+Сайт: https://cergeu23737.github.io/OldTendo-Website/
+
+OldTendo — независимый фан-проект, не связанный с Nintendo Co., Ltd.
