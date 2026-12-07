@@ -18,6 +18,6 @@
 
 Репозиторий подготовлен для GitHub Pages. В Settings → Pages выбери Deploy from a branch, ветку `main` и папку `/ (root)`, если Pages ещё не включён.
 
-Сайт: https://cergeu23737.github.io/OldTendo-Website/
+Сайт: https://cergeu23737.github.io/OldTendo-Website./
 
 OldTendo — независимый фан-проект, не связанный с Nintendo Co., Ltd.
