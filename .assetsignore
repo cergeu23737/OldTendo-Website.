@@ -1,0 +1,8 @@
+.git/
+.github/
+functions/
+migrations/
+src/
+wrangler.jsonc
+.assetsignore
+README.md
